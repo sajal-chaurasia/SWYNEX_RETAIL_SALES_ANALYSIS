@@ -1,0 +1,16 @@
+SWYNEX Task 2 – Original-to-Output Workflow
+
+1. Imported the retail sales dataset into Microsoft Excel.
+2. Reviewed the original data fields: Order ID, Date, Region, Category, Quantity, Unit Price, Unit Cost and Returned.
+3. Used cleaned data containing 501 records.
+4. Calculated Net Sales for non-returned transactions.
+5. Calculated Gross Profit using Net Sales and Total Cost.
+6. Calculated Margin Percentage and Return Rate.
+7. Performed Month-wise analysis from January to May 2026.
+8. Performed Category-wise analysis for Accessories, Electronics, Home and Office.
+9. Performed Region-wise analysis for East, North, South and West.
+10. Prepared the final analysis workbook and validation evidence.
+
+Output
+
+The final output contains monthly, category-wise and region-wise sales and profitability analysis.
