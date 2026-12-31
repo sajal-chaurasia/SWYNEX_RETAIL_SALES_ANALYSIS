@@ -1,4 +1,4 @@
-SWYNEX Task 03 – Management KPI Dashboard
+## SWYNEX Task 03 – Management KPI Dashboard
 
 Project Overview
 
@@ -57,3 +57,31 @@ Dashboard results depend on the selected filters and the quality of the source d
 
 
 
+## SWYNEX Task 4: Retail Sales Margin Analysis and Recommendations.
+
+Analyze retail sales data to identify sales trends, profit margins and return rates, and provide data - driven recommendations.
+
+## Tools Used : 
+
+Google Sheets, Data Cleanig, Formulas, KPI Analysis and Data Visualization.
+
+## Key Findings :
+
+-- Electronics Net Sales : ₹2,03,582.32
+-- Electronics Profit Margin : 35.88%
+
+# Recommendations :
+
+1. Reduce product returns in Electronics.
+2. Increase sales of high-margin Home products.
+3. Review product pricing and costs in Accessories.
+
+# Estimated Impact :
+
+-- Electronics : ₹20,358.23
+-- Home : ₹10,871.76
+-- Accessories : ₹5,245.88
+
+NOTE : These are estimates sales scenarios, not confirmed profit increases.
+
+## GOOGLE SHEETS PROJECT LINK : [https://docs.google.com/spreadsheets/d/1Ij4MfYghszjGif7uVtknkCqZeV0dgmpbsmKrC2LvHtQ/edit?usp=sharing]
