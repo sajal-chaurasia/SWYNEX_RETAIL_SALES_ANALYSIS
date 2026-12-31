@@ -85,3 +85,5 @@ Google Sheets, Data Cleanig, Formulas, KPI Analysis and Data Visualization.
 NOTE : These are estimates sales scenarios, not confirmed profit increases.
 
 ## GOOGLE SHEETS PROJECT LINK : [https://docs.google.com/spreadsheets/d/1Ij4MfYghszjGif7uVtknkCqZeV0dgmpbsmKrC2LvHtQ/edit?usp=sharing]
+
+[ VIEW TASK 4 FINAL REPORT (PDF)] : (SWYNEX_TASK_4_MARGIN_RECOMMENDATIONS (1).pdf)
